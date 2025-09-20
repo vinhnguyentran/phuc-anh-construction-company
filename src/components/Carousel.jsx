@@ -27,12 +27,12 @@ const Carousel = ({ listImg }) => {
     <>
       <div className="slideshow-container">
         {listImg.map((img, index) => (
-            <div key={index} style={{display: showSlides(index)}}>
+            <div key={index} style={{display: showSlides(index)}} >
               
-              <div className="numbertext">
+              <div className="absolute text-orange-600 pt-4 p-4">
                 {img.id}/{listImg.length}
               </div>
-              <img src={img.url} alt="img" style={{height: "250px"}}/>
+              <img src={img.url} alt="img" style={{height: "250px"}} className="w-full"/>
             </div>
         ))}
       </div>

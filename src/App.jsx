@@ -4,6 +4,8 @@ import ServiceSection from "./components/ServiceSection";
 import Workflow from "./components/Workflow";
 import ProjectSection from "./components/ProjectSection";
 import { BrowserRouter, Route, Routes } from "react-router-dom";
+import Contact from "./components/Contact";
+import Footer from "./components/Footer";
 export const App = () => {
   return (
     <>
@@ -19,6 +21,8 @@ export const App = () => {
                 <ServiceSection />
                 <Workflow />
                 <ProjectSection />
+                <Contact/>
+                <Footer/>
               </div>
             }
           />

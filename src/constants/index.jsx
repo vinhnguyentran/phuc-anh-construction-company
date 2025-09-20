@@ -151,102 +151,103 @@ export const projectList = [
     price: "45000000000",
     address: "208 Vĩnh Lộc A, Bình Tân, TP.Hồ Chí Minh",
     rate: 5,
-    startDate: '20/10/2018',
-    endDate: '20/10/2021',
+    startDate: "20/10/2018",
+    endDate: "20/10/2021",
     img: [
       {
-        id:1,
+        id: 1,
         url: b1_img1,
       },
       {
-        id:2,
+        id: 2,
         url: b1_img2,
       },
       {
-        id:3,
+        id: 3,
         url: b1_img3,
-      }
+      },
     ],
     partner: [
       {
         id: 1,
         name: "công ty vật liệu xây dựng Thanh Long",
-        logo: logo1
+        logo: logo1,
       },
       {
         id: 1,
         name: "công ty thiết bị nội thất An Nam",
-        logo: logo2
+        logo: logo2,
       },
-    ]
+    ],
   },
   {
     title: "Nhà xưởng dệt Dana",
     price: "22000000000",
     address: "208 Vĩnh Lộc A, Bình Tân, TP.Hồ Chí Minh",
     rate: 5,
-    startDate: '20/10/2018',
-    endDate: '20/10/2021',
+    startDate: "20/10/2018",
+    endDate: "20/10/2021",
     img: [
       {
-        id:1,
+        id: 1,
         url: b2_img1,
       },
       {
-        id:2,
+        id: 2,
         url: b2_img2,
       },
       {
-        id:3,
+        id: 3,
         url: b2_img3,
-      }
+      },
     ],
     partner: [
       {
         id: 1,
         name: "công ty vật liệu xây dựng Thanh Long",
-        logo: logo1
+        logo: logo1,
       },
       {
         id: 1,
         name: "công ty thiết bị nội thất An Nam",
-        logo: logo2
+        logo: logo2,
       },
-    ]
+    ],
   },
   {
-    title: "Nâng cấp nội ngoại thất và trang thiết bị phòng học trường Nguyễn Bá Phát",
+    title:
+      "Nâng cấp nội ngoại thất và trang thiết bị phòng học trường Nguyễn Bá Phát",
     price: "500000000",
     address: "208 Vĩnh Lộc A, Bình Tân, TP.Hồ Chí Minh",
     rate: 5,
-    startDate: '20/10/2018',
-    endDate: '20/10/2021',
+    startDate: "20/10/2018",
+    endDate: "20/10/2021",
     img: [
       {
-        id:1,
+        id: 1,
         url: b3_img1,
       },
       {
-        id:2,
+        id: 2,
         url: b3_img2,
       },
       {
-        id:3,
+        id: 3,
         url: b3_img3,
-      }
+      },
     ],
     partner: [
       {
         id: 1,
         name: "công ty vật liệu xây dựng Thanh Long",
-        logo: logo1
+        logo: logo1,
       },
       {
         id: 1,
         name: "công ty thiết bị nội thất An Nam",
-        logo: logo2
+        logo: logo2,
       },
-    ]
+    ],
   },
 ];
 
@@ -273,3 +274,17 @@ export const communityLinks = [
   { href: "#", text: "Hackathons" },
   { href: "#", text: "Jobs" },
 ];
+export const formatter = new Intl.NumberFormat("vi-VN", {
+  style: "currency",
+  currency: "VND",
+});
+
+export const FormatMoneyText = (money) => {
+  if(money > 1000000 && money < 1000000000){
+    return money = (money / 1000000) + " Triệu"
+  }
+  
+  if (money > 1000000000) {
+    return money = money / 1000000000 + " Tỷ";
+  }
+};
